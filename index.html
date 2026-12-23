@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学校コンシェルジュ サポート</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header><img src="icon.png" alt=""><p class="logo">学校コンシェルジュ</p><div class="sub">学校のおたより整理</div></header>
+<video id="hero" class="hero" src="hero.mp4" poster="hero.jpg" width="1080" height="506" autoplay muted loop playsinline aria-label="ランドセルを背負った二人が、桜の校門の前で手を振るアニメ"></video>
+<section class="card">
+<h1>サポート</h1>
+<p>学校コンシェルジュは、学校のプリントを撮ると、提出期限、持ち物、集金、行事、連絡事項などに分けて、やることを日付順に並べる iPhone アプリです。読み取りと整理は iPhone の中で行い、開発者のサーバーはありません。</p>
+
+<h2>はじめ方</h2>
+<ol>
+<li>右上のカメラのボタンから、プリントを撮るか、写真・スクリーンショット・PDF を選びます。</li>
+<li>「読み取る」を押し、日付や持ち物を紙と見比べて、違うところを直します。</li>
+<li>保存すると、日付順に表示されます。必要な予定は、リマインダー付きで iPhone のカレンダーに追加できます。</li>
+</ol>
+
+<h2>うまく読み取れないとき</h2>
+<ul>
+<li>明るい場所で、紙を平らにして真上から撮ってください。</li>
+<li>行事予定表は「行事予定表」を選び、紙全体が入るように撮ってください。文字が小さい表は、半分ずつ撮ると読みやすくなります。</li>
+<li>読み取りには間違いが含まれることがあります。大切な日付や金額は、必ず元のプリントで確かめてください。</li>
+<li>Apple Intelligence が使える iPhone では端末内の AI が整理します。使えない場合は、「締切」「持ち物」などの言葉を手がかりに分けます。</li>
+</ul>
+
+<h2>通知が届かないとき</h2>
+<ul>
+<li>アプリの「設定」で「学校のことを通知する」がオンになっているか確かめてください。</li>
+<li>iPhone の「設定」で、学校コンシェルジュの通知が許可されているか確かめてください。</li>
+<li>予約できる通知の数に上限があります。ときどきアプリを開くと、先の分が補充されます。</li>
+</ul>
+
+<h2>家族に送るには</h2>
+<p>「家族に送る」から AirDrop などで送れます。相手の iPhone にも学校コンシェルジュが必要です。自動では同期しないので、済みのチェックなどを合わせたいときは、もう一度送ってください。</p>
+
+<h2>カレンダーから消すには</h2>
+<p>アプリでプリントを消しても、カレンダーに追加した予定は残ります。カレンダーアプリで消してください。</p>
+
+<h2>機種変更・控え</h2>
+<p>「設定」の「控えを書き出す」で記録をファイルに保存し、新しい iPhone の「控えから戻す」で読み込めます。元のプリントの写真は控えに含まれません。</p>
+
+<h2>お問い合わせ</h2>
+<p><a href="mailto:thenexeed318@gmail.com">thenexeed318@gmail.com</a><br><small>お子さんの名前や学校名は書かずに、画像に写っている場合は隠してお送りください。</small></p>
+</section>
+
+<nav><a href="privacy.html">プライバシーポリシー</a></nav>
+</main>
+<script>
+// 押すと止まる・動く。「視差効果を減らす」の設定では最初から止めておく
+const v = document.getElementById("hero");
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.autoplay = false; v.pause(); }
+v.addEventListener("click", () => v.paused ? v.play() : v.pause());
+</script>
+</body>
+</html>
